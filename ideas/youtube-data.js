@@ -90,7 +90,7 @@ export const videos = [
   },
   {
     id: "q_TZt897Bq4",
-    title: "첨 출근 전날 새 구두를 망치로 두드린 아빠, 다음 날 딸이 울었다",
+    title: "첫 출근 전날 새 구두를 망치로 두드린 아빠, 다음 날 딸이 울었다",
     type: "쇼츠",
     channel: "jaeminan",
     status: "공개",
@@ -136,7 +136,7 @@ export const videos = [
   },
   {
     id: "Ml5IkJiZ3Ek",
-    title: "가게 연 첨날, 김밥 꼬다리만 달라는 아버지에게 딸이 내어 준 한 접시",
+    title: "가게 연 첫날, 김밥 꼬다리만 달라는 아버지에게 딸이 내어 준 한 접시",
     type: "쇼츠",
     channel: "jaeminan",
     status: "비공개",
@@ -151,7 +151,7 @@ export const videos = [
   },
   {
     id: "DZlK7WtFFLE",
-    title: "첨 출근 전날 제 버스표를 취소한 아빠가 지도를 꺼낸 이유",
+    title: "첫 출근 전날 제 버스표를 취소한 아빠가 지도를 꺼낸 이유",
     type: "쇼츠",
     channel: "jaeminan",
     status: "비공개",

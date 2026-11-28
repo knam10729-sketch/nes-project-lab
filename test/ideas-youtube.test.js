@@ -79,7 +79,7 @@ test("youtube data has real rows, no episode marks, and unknown cells stay empty
   assert.equal(videos.filter((row) => row.channel === "jaeminan").length, 18);
   assert.equal(videos.filter((row) => row.channel === "neszal").length, 7);
   const shoes = videos.find((row) => row.id === "q_TZt897Bq4");
-  assert.equal(shoes.title, "첨 출근 전날 새 구두를 망치로 두드린 아빠, 다음 날 딸이 울었다");
+  assert.equal(shoes.title, "첫 출근 전날 새 구두를 망치로 두드린 아빠, 다음 날 딸이 울었다");
   assert.equal(shoes.status, "공개");
   assert.equal(shoes.views, 1672);
   const reserved = videos.find((row) => row.id === "oZh1uBgclLA");
@@ -96,7 +96,7 @@ test("youtube data has real rows, no episode marks, and unknown cells stay empty
   const trailer = videos.find((row) => row.id === "TGbj1WouBLE");
   assert.equal(trailer.title, "7년 동안 손도 안 댄 국밥 한 그릇, 그릇 밑에서 나온 아들의 글씨");
   const gimbap = videos.find((row) => row.id === "Ml5IkJiZ3Ek");
-  assert.equal(gimbap.title, "가게 연 첨날, 김밥 꼬다리만 달라는 아버지에게 딸이 내어 준 한 접시");
+  assert.equal(gimbap.title, "가게 연 첫날, 김밥 꼬다리만 달라는 아버지에게 딸이 내어 준 한 접시");
   assert.equal(formatLength(1015), "16:55");
   assert.equal(formatLength(57), "0:57");
   assert.equal(formatLength(null), "-");
