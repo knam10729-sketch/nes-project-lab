@@ -88,3 +88,28 @@ th{color:var(--muted);font-weight:700;font-size:12px}
 .player-empty p{margin:0;font-size:14px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(min-width:641px){.player-form{grid-template-columns:1fr auto}.player-actions{grid-template-columns:auto auto}.player-actions button{padding:0 22px}}
+.idea-tools{display:flex;flex-wrap:wrap;gap:8px}
+.yt-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+.yt-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.yt-card strong{display:block;margin-top:4px;font-size:18px;letter-spacing:-.03em}
+.yt-filters{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 14px}
+.yt-filters label{display:grid;gap:4px;font-size:12px;font-weight:800;color:var(--muted)}
+.yt-filters select{min-height:44px;min-width:160px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-weight:700;padding:0 12px}
+.yt-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.yt-table{width:100%;min-width:980px;border-collapse:collapse;font-size:13px}
+.yt-table th,.yt-table td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line);line-height:1.5;white-space:nowrap}
+.yt-table th{position:sticky;top:0;background:var(--surface-alt);z-index:1}
+.yt-table th button{all:unset;cursor:pointer;font:inherit;font-weight:800;color:var(--muted);font-size:12px}
+.yt-table th button:after{content:"";margin-left:4px}
+.yt-table th button[data-dir="asc"]:after{content:"▲"}
+.yt-table th button[data-dir="desc"]:after{content:"▼"}
+.yt-table .yt-title{white-space:normal;min-width:220px;font-weight:700}
+.yt-table .yt-title a{text-decoration:underline;text-underline-offset:3px}
+.yt-table .yt-channel{white-space:pre-line;color:var(--muted);font-size:12px}
+.yt-table .num{font-variant-numeric:tabular-nums;text-align:right}
+.yt-table tr.is-private td{color:var(--muted)}
+@media(min-width:800px){.yt-summary{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+.yt-table th:first-child,.yt-table td.yt-title{position:sticky;left:0;background:var(--surface);z-index:2;box-shadow:8px 0 8px -8px var(--shadow)}
+.yt-table th:first-child{background:var(--surface-alt);z-index:3}
+@media(max-width:799px){.yt-summary .yt-card:last-child{grid-column:1/-1}}
