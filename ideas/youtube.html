@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<title>유튜브 | 정한.kr</title>
+<meta name="description" content="지금까지 만든 유튜브 영상을 한눈에 보는 표">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('nes-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/games/games.css">
+<link rel="stylesheet" href="/ideas/ideas.css">
+<script src="/theme.js" defer></script>
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="/#home">정한<span>.</span>kr</a><nav aria-label="주 메뉴"><a href="/#projects">프로젝트</a><a href="/#experience">업무 경험</a><a href="/#skills">Skills</a><a href="/utils">유틸리티</a><a href="/guestbook">방명록</a><a href="/ideas" aria-current="page">아이디어</a><a href="/games">게임</a><a href="/about">만든이</a><button id="themeToggle" class="theme-toggle" type="button" aria-label="블랙 테마로 전환" aria-pressed="true"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">블랙</span></button></nav></div></header>
+<main class="idea-wrap youtube-wrap">
+<a class="back-link" href="/ideas">← 아이디어 보드</a>
+<p class="eyebrow">YOUTUBE</p>
+<h1>유튜브</h1>
+<p class="copy">지금까지 만든 유튜브 영상을 제목·길이·조회수와 함께 한눈에 보는 표입니다. 모르는 칸은 - 로 비워 두었습니다.</p>
+<p class="caption" id="collectedAt"></p>
+<div class="yt-summary" id="ytSummary"></div>
+<div class="yt-filters" role="group" aria-label="표 필터">
+<label>유형
+<select id="filterType">
+<option value="">전체</option>
+<option value="롱폼">롱폼</option>
+<option value="쇼츠">쇼츠</option>
+</select>
+</label>
+<label>채널
+<select id="filterChannel">
+<option value="">전체</option>
+<option value="jaeminan">재미난 이야기</option>
+<option value="neszal">네스의 실화극장 (@neszal)</option>
+</select>
+</label>
+</div>
+<div class="yt-table-wrap">
+<table class="yt-table" id="ytTable">
+<thead>
+<tr>
+<th><button type="button" data-sort="title">제목</button></th>
+<th><button type="button" data-sort="type">유형</button></th>
+<th><button type="button" data-sort="channel">채널</button></th>
+<th><button type="button" data-sort="status">상태</button></th>
+<th><button type="button" data-sort="lengthSeconds">길이</button></th>
+<th><button type="button" data-sort="publishedAtKst">게시(KST)</button></th>
+<th><button type="button" data-sort="views">조회수</button></th>
+<th><button type="button" data-sort="likes">좋아요</button></th>
+<th><button type="button" data-sort="comments">댓글</button></th>
+<th><button type="button" data-sort="score">점수</button></th>
+<th><button type="button" data-sort="note">메모</button></th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+<p class="caption">비공개·예약 링크는 채널 주인만 열 수 있습니다. 조회수·좋아요·길이는 공개된 영상만 적었고, 댓글 수는 이번에 확인하지 못했습니다. 게시 시각은 한국 시간(KST)입니다.</p>
+<p class="caption" id="ytSources"></p>
+</main>
+<footer class="wrap">© <span id="year"></span> 정한.kr</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+<script src="/ideas/youtube.js" type="module"></script>
+</body>
+</html>
